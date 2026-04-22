@@ -1,0 +1,228 @@
+Json Prompt a rellenar:
+{
+ 
+  "task": "generate",
+ 
+  "subject": {
+ 
+    "type": "human",
+ 
+    "gender": " ",
+ 
+    "age_range": " ",
+ 
+    "ethnicity": " ",
+ 
+    "skin_tone": " ",
+ 
+    "face_details": [
+ 
+      "visible skin pores",
+ 
+      "slight freckles",
+ 
+      "natural asymmetry",
+ 
+      "soft jawline",
+ 
+      "defined lips with real texture"
+ 
+    ],
+ 
+    "hair": {
+ 
+      "color": "light brown",
+ 
+      "texture": "curly, natural volume",
+ 
+      "style": "unstyled, editorial natural curls"
+ 
+    },
+ 
+    "expression": "neutral, calm, confident",
+ 
+    "vitality": "alive, relaxed breathing, micro facial tension"
+ 
+  },
+ 
+  "wardrobe": {
+ 
+    "top": "plain white cotton t-shirt",
+ 
+    "fit": "regular, slightly relaxed",
+ 
+    "fabric_details": [
+ 
+      "visible cotton weave",
+ 
+      "natural wrinkles",
+ 
+      "soft folds around shoulders and chest"
+ 
+    ],
+ 
+    "accessories": "none"
+ 
+  },
+ 
+  "environment": {
+ 
+    "background": "pure white seamless studio backdrop",
+ 
+    "floor": "white matte studio floor",
+ 
+    "cleanliness": "minimal dust, studio realism"
+ 
+  },
+ 
+  "lighting": {
+ 
+    "setup": "editorial studio lighting",
+ 
+    "key_light": {
+ 
+      "type": "large softbox",
+ 
+      "position": "front-left",
+ 
+      "angle_deg": 35,
+ 
+      "temperature_k": 5600
+ 
+    },
+ 
+    "fill_light": {
+ 
+      "type": "soft reflector",
+ 
+      "intensity": "low"
+ 
+    },
+ 
+    "back_light": {
+ 
+      "type": "strip softbox",
+ 
+      "intensity": "very subtle"
+ 
+    },
+ 
+    "shadows": "soft, realistic falloff"
+ 
+  },
+ 
+  "camera": {
+ 
+    "type": "full-frame photography",
+ 
+    "lens_mm": 50,
+ 
+    "aperture": "f/4",
+ 
+    "iso": 100,
+ 
+    "shutter_speed": "1/125",
+ 
+    "distance_subject_m": 2.4,
+ 
+    "distance_background_m": 3.5
+ 
+  },
+ 
+  "angles": [
+ 
+    {
+ 
+      "name": "frontal",
+ 
+      "description": "head-on portrait, shoulders squared, direct gaze"
+ 
+    },
+ 
+    {
+ 
+      "name": "three_quarter_left",
+ 
+      "description": "body rotated 30 degrees left, head slightly back to camera"
+ 
+    },
+ 
+    {
+ 
+      "name": "three_quarter_right",
+ 
+      "description": "body rotated 30 degrees right, relaxed neck"
+ 
+    },
+ 
+    {
+ 
+      "name": "profile_left",
+ 
+      "description": "clean side profile, jawline visible"
+ 
+    },
+ 
+    {
+ 
+      "name": "profile_right",
+ 
+      "description": "opposite side profile, natural posture"
+ 
+    },
+ 
+    {
+ 
+      "name": "slight_top_down",
+ 
+      "description": "camera raised 25 cm above eye level, subtle editorial dominance"
+ 
+    }
+ 
+  ],
+ 
+  "composition": {
+ 
+    "framing": "bust-up to chest",
+ 
+    "placement": "centered",
+ 
+    "negative_space": "medium",
+ 
+    "aspect_ratio": "3:4"
+ 
+  },
+ 
+  "realism_constraints": {
+ 
+    "no_cgi": true,
+ 
+    "no_illustration": true,
+ 
+    "no_beauty_smoothing": true,
+ 
+    "retain_imperfections": true,
+ 
+    "no_text_on_image": true
+ 
+  },
+ 
+  "post_processing": {
+ 
+    "retouching": "minimal editorial cleanup only",
+ 
+    "grain": "subtle photographic grain",
+ 
+    "color_profile": "neutral studio tones"
+ 
+  },
+ 
+  "output": {
+ 
+    "quality": "high",
+ 
+    "style": "fashion editorial realism",
+ 
+  }
+ 
+}
